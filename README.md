@@ -54,7 +54,7 @@ I play **guitar, bass, piano and drums**. Mostly listen to alternative rock, esp
 `Guitar` `Bass` `Piano` `Drums`
 
 ### 🎧 Music
-Radiohead · Muse · Alternative Rock
+Alternative Rock like Radiohead but also Queen or Nirvana. Love The Strokes as well 😛
 
 ---
 
